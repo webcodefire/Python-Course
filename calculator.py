@@ -51,4 +51,3 @@ tk.Button(root, text="C", padx=20, pady=20, font=("Arial", 18, "bold"), bg="#f33
           command=clear).grid(row=5, column=0, columnspan=4, sticky="we", padx=10, pady=10)
 
 root.mainloop()
-
